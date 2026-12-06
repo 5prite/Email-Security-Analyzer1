@@ -1,0 +1,16 @@
+
+From: "PayPal Support" <support@paypal.com>
+To: customer@example.com
+Subject: Your monthly account statement
+Reply-To: support@paypal.com
+Authentication-Results: mail.example.com; spf=pass; dkim=pass; dmarc=pass
+Date: Sun, 22 Nov 2026 12:00:00 -0500
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Hello,
+
+Your monthly account statement is now available.
+
+Thank you,
+PayPal Support

@@ -1,0 +1,15 @@
+
+From: "PayPal Billing" <billing@paypal.com>
+To: customer@example.com
+Reply-To: billing@paypal.com
+Subject: Your monthly billing statement
+Authentication-Results: mail.example.com; spf=fail; dkim=fail; dmarc=pass
+Date: Sun, 22 Nov 2026 12:00:00 -0500
+Content-Type: text/plain; charset=UTF-8
+
+Hello,
+
+Your monthly billing statement is available.
+
+Thank you,
+PayPal Billing

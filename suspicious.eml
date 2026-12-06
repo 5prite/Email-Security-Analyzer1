@@ -1,0 +1,17 @@
+
+From: "PayPal Billing" <billing@paypal.com>
+To: customer@example.com
+Reply-To: payments@account-review.example
+Subject: Your recent payment
+Authentication-Results: mail.example.com; spf=pass; dkim=pass; dmarc=pass
+Date: Sun, 22 Nov 2026 12:00:00 -0500
+Content-Type: text/plain; charset=UTF-8
+
+Hello,
+
+We are contacting you regarding a recent payment.
+
+Please reply to this message if you have questions.
+
+Thank you,
+PayPal Billing
